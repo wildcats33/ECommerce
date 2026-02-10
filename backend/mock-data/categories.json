@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "name": "T-Shirts",
+    "description": "Casual and comfortable t-shirts for everyday wear"
+  },
+  {
+    "id": 2,
+    "name": "Hoodies",
+    "description": "Warm and cozy hoodies and sweatshirts"
+  },
+  {
+    "id": 3,
+    "name": "Jackets",
+    "description": "Stylish jackets for any weather"
+  },
+  {
+    "id": 4,
+    "name": "Jeans",
+    "description": "Quality denim jeans in various fits"
+  },
+  {
+    "id": 5,
+    "name": "Accessories",
+    "description": "Complete your look with accessories"
+  }
+]

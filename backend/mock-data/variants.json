@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1,
+    "productId": 1,
+    "size": "S",
+    "color": "Blue",
+    "stock": 50,
+    "sku": "TSHIRT-001-BLU-S",
+    "additionalPrice": 0.0
+  },
+  {
+    "id": 2,
+    "productId": 1,
+    "size": "M",
+    "color": "Blue",
+    "stock": 75,
+    "sku": "TSHIRT-001-BLU-M",
+    "additionalPrice": 0.0
+  },
+  {
+    "id": 3,
+    "productId": 1,
+    "size": "L",
+    "color": "Blue",
+    "stock": 60,
+    "sku": "TSHIRT-001-BLU-L",
+    "additionalPrice": 0.0
+  },
+  {
+    "id": 4,
+    "productId": 1,
+    "size": "M",
+    "color": "Red",
+    "stock": 40,
+    "sku": "TSHIRT-001-RED-M",
+    "additionalPrice": 0.0
+  },
+  {
+    "id": 5,
+    "productId": 2,
+    "size": "M",
+    "color": "Black",
+    "stock": 30,
+    "sku": "HOODIE-001-BLK-M",
+    "additionalPrice": 0.0
+  },
+  {
+    "id": 6,
+    "productId": 2,
+    "size": "L",
+    "color": "Black",
+    "stock": 25,
+    "sku": "HOODIE-001-BLK-L",
+    "additionalPrice": 0.0
+  },
+  {
+    "id": 7,
+    "productId": 3,
+    "size": "M",
+    "color": "Denim Blue",
+    "stock": 20,
+    "sku": "JACKET-001-DEN-M",
+    "additionalPrice": 0.0
+  },
+  {
+    "id": 8,
+    "productId": 4,
+    "size": "32",
+    "color": "Dark Wash",
+    "stock": 45,
+    "sku": "JEANS-001-DRK-32",
+    "additionalPrice": 0.0
+  },
+  {
+    "id": 9,
+    "productId": 5,
+    "size": "M",
+    "color": "White",
+    "stock": 55,
+    "sku": "TSHIRT-002-WHT-M",
+    "additionalPrice": 0.0
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "user-1",
+    "email": "demo@example.com",
+    "passwordHash": "AQAAAAIAAYagAAAAEKxJ7qLVz9Jl0vbZGmKBqVXJ5K8jH3g2F1e0D9c8B7a6Z5y4X3w2V1u0",
+    "firstName": "Demo",
+    "lastName": "User",
+    "phoneNumber": "+1234567890",
+    "emailConfirmed": true
+  },
+  {
+    "id": "user-2",
+    "email": "john@example.com",
+    "passwordHash": "AQAAAAIAAYagAAAAEKxJ7qLVz9Jl0vbZGmKBqVXJ5K8jH3g2F1e0D9c8B7a6Z5y4X3w2V1u0",
+    "firstName": "John",
+    "lastName": "Doe",
+    "phoneNumber": "+9876543210",
+    "emailConfirmed": true
+  }
+]

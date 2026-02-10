@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Cotton T-Shirt",
+    "description": "Comfortable everyday t-shirt made from 100% organic cotton",
+    "price": 29.99,
+    "discountPrice": 24.99,
+    "sku": "TSHIRT-001",
+    "categoryId": 1,
+    "isFeatured": true,
+    "isActive": true,
+    "createdDate": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": 2,
+    "name": "Premium Hoodie",
+    "description": "Warm and cozy premium quality hoodie",
+    "price": 79.99,
+    "discountPrice": 59.99,
+    "sku": "HOODIE-001",
+    "categoryId": 2,
+    "isFeatured": true,
+    "isActive": true,
+    "createdDate": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": 3,
+    "name": "Denim Jacket",
+    "description": "Classic denim jacket with modern fit",
+    "price": 89.99,
+    "discountPrice": null,
+    "sku": "JACKET-001",
+    "categoryId": 3,
+    "isFeatured": true,
+    "isActive": true,
+    "createdDate": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": 4,
+    "name": "Slim Fit Jeans",
+    "description": "Comfortable slim fit jeans in dark wash",
+    "price": 69.99,
+    "discountPrice": null,
+    "sku": "JEANS-001",
+    "categoryId": 4,
+    "isFeatured": false,
+    "isActive": true,
+    "createdDate": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": 5,
+    "name": "Graphic Tee",
+    "description": "Trendy graphic print t-shirt",
+    "price": 34.99,
+    "discountPrice": 27.99,
+    "sku": "TSHIRT-002",
+    "categoryId": 1,
+    "isFeatured": true,
+    "isActive": true,
+    "createdDate": "2026-01-02T00:00:00Z"
+  }
+]
